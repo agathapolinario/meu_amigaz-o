@@ -1,0 +1,65 @@
+/*importando fontes para meu titulo principal*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*importanto subtitulo*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/*pagaragrafo*/
+@import url('https://fonts.googleapis.com/css2?family=Jomhuria&display=swap');
+
+body {
+    background-color: #94A66D;
+
+}
+
+.cabeçalho {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    color: #BF622C;
+    /*mudando a fonte do meu cabeçalho*/
+}
+
+a {
+    color: #BF622C;
+    /*trocando a cor do link*/
+}
+
+.caixas {
+    margin: 20px;
+    background-color: #77B3D9;
+    /*organizando as caixas*/
+    padding-left: 100px;
+    font-size: 27px;
+    border: 20px;
+    width: 800px;
+    height: 400px;
+    padding-top: 30px;
+    box-sizing: border-box;
+    padding-right: 50px;
+    margin-left: 250px;
+    border-radius: 20px;
+
+}
+
+h3 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "width" 100;
+    color: aliceblue;
+}
+
+#temas {
+    background-color: #FCABB3;
+}
+
+#onde {
+    background-color: #BF622C;
+}
+
+p {
+    color: rgb(207, 196, 182);
+    font-family: "Jomhuria", serif;
+    font-weight: 400;
+    font-style: normal;
+}
